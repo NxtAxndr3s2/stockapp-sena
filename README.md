@@ -7,52 +7,44 @@
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
 </p>
 
-## About Laravel
+## StockApp SENA
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+Sistema web de gestion de inventario desarrollado con Laravel y PostgreSQL para controlar productos, entradas, salidas y auditoria de movimientos en tiempo real.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Descripcion
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+StockApp SENA permite administrar inventario de forma segura y trazable.  
+Incluye autenticacion de usuarios, CRUD de modulos base, flujo de compras/ventas, facturacion, reportes y carrito por usuario.
 
-## Learning Laravel
+## Funcionalidades principales
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+- Autenticacion con Laravel Breeze (registro, login, logout).
+- CRUD completo de:
+  - Categorias
+  - Subcategorias
+  - Productos
+  - Proveedores
+  - Clientes
+- Registro de entradas con multiples productos.
+- Registro de salidas con validacion de stock.
+- Auditoria de movimientos con filtros por tipo, producto y fecha.
+- Dashboard con indicadores de inventario y alerta de stock critico.
+- Facturacion automatica al registrar una salida.
+- Reporte de inventario con valor de compra y valor potencial de venta.
+- Carrito de compras por usuario con checkout y descuento de stock.
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## Tecnologias
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+- PHP 8.2+
+- Laravel 11
+- PostgreSQL
+- Laravel Breeze
+- Tailwind CSS / Blade
+- Vite
 
-## Agentic Development
+## Instalacion y ejecucion
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
-
+1. Clonar el proyecto e ingresar a la carpeta.
 ```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
-```
-
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
-
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+git clone <URL_DEL_REPOSITORIO>
+cd stockapp-sena
